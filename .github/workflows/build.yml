@@ -11,6 +11,6 @@ jobs:
         with: {registry: ghcr.io, username: "${{ github.actor }}", password: "${{ secrets.GITHUB_TOKEN }}"}
       - uses: docker/build-push-action@v6
         with:
-          tags: ghcr.io/${{ github.repository_owner }}/shortchang-render:2
+          tags: ghcr.io/${{ github.repository_owner }}/shortchang-render:3
           outputs: type=registry,compression=zstd,force-compression=true,oci-mediatypes=true
           labels: org.opencontainers.image.source=https://github.com/${{ github.repository }}
